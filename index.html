@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Budget Tracker</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Budget Tracker</h1>
+
+    <!-- Add Transaction -->
+    <div class="form">
+        <input type="text" id="desc" placeholder="Description">
+        <input type="number" id="amount" placeholder="Amount">
+        <select id="type">
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+        </select>
+        <button onclick="addTransaction()">Add</button>
+    </div>
+
+    <!-- Filter -->
+    <div class="filter">
+        <select id="filter" onchange="renderTransactions()">
+            <option value="All">All</option>
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+        </select>
+    </div>
+
+    <!-- Transaction List -->
+    <ul id="transactionList"></ul>
+
+    <!-- Totals -->
+    <div class="totals">
+        <p>Total Income: ₹<span id="income">0</span></p>
+        <p>Total Expense: ₹<span id="expense">0</span></p>
+        <p>Balance: ₹<span id="balance">0</span></p>
+    </div>
+
+    <!-- Chart -->
+    <canvas id="chart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

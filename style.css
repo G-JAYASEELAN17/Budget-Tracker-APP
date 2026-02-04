@@ -1,0 +1,178 @@
+/* ---------- Global Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- Body ---------- */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+    display: flex;
+    justify-content: center;
+    padding: 30px 10px;
+}
+
+/* ---------- Main Container ---------- */
+.container {
+    width: 420px;
+    max-width: 95%;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* ---------- Title ---------- */
+h1 {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #222;
+    letter-spacing: 0.5px;
+}
+
+/* ---------- Form Section ---------- */
+.form input,
+.form select,
+.form button {
+    width: 100%;
+    margin: 6px 0;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+/* Input focus */
+.form input:focus,
+.form select:focus {
+    border-color: #4caf50;
+    outline: none;
+}
+
+/* Add Button */
+.form button {
+    background: #4caf50;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.form button:hover {
+    background: #43a047;
+}
+
+/* ---------- Filter ---------- */
+.filter select {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* ---------- Transaction List ---------- */
+ul {
+    list-style: none;
+    margin-top: 14px;
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+/* Transaction Item */
+li {
+    padding: 12px;
+    margin: 7px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+li:hover {
+    transform: scale(1.01);
+}
+
+/* Income styling */
+.income {
+    border-left: 6px solid #2e7d32;
+    background: #e8f5e9;
+    color: #1b5e20;
+}
+
+/* Expense styling */
+.expense {
+    border-left: 6px solid #c62828;
+    background: #ffebee;
+    color: #b71c1c;
+}
+
+/* Delete Button */
+button.delete {
+    background: #e53935;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button.delete:hover {
+    background: #c62828;
+}
+
+/* ---------- Totals Section ---------- */
+.totals {
+    margin-top: 14px;
+    background: #f5f7fa;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.totals p {
+    margin: 6px 0;
+    font-weight: 500;
+}
+
+/* Balance Highlight */
+#balance {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* ---------- Chart ---------- */
+canvas {
+    margin-top: 18px;
+}
+
+/* ---------- Scrollbar ---------- */
+ul::-webkit-scrollbar {
+    width: 6px;
+}
+
+ul::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 10px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+    .container {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    li {
+        font-size: 13px;
+    }
+}
